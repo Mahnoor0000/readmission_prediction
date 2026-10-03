@@ -11,8 +11,6 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Model files (large binaries)
-*.pkl
-*.pickle
 *.joblib
 *.h5
 *.keras
